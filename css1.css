@@ -1,0 +1,128 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: dimgrey;
+    background-image: url(img/96f6d991e4370cf48295157c8cf99654.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+header{
+    display: flex;
+    width: 100%;
+    height: 30px;
+    background-color: black;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 0 10px;
+    border-bottom-left-radius: 40px;
+}
+header h2{
+    color: wheat;
+}
+#s1{
+    color: #bb3d07;
+}
+#s2{
+    color: goldenrod;
+}
+button{
+    background-color: rgba(167, 9, 9, 0.822);
+    color: white;
+    border: none;
+    border-radius: 20px 90px;
+    order: 4;
+}
+button:hover{
+    background-color: rgb(116, 0, 87);
+    
+}
+.fa-solid{
+    order: 0;
+    color:  rgba(167, 9, 9, 0.822);
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 20px;
+}
+.card1{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    border-radius: 18px;
+    background-image: url(img/9fb8865cd0a325a91f1fdbd60a43d7d8.jpg);
+    background-size: cover;
+}
+.card2{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    border-radius: 18px;
+    background-image: url(img/5d4a8eac2d3e930c805f73422a2216c5.jpg);
+    background-size: cover;
+}
+.card3{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    border-radius: 18px;
+    background-image: url(img/b3561514edd55643b3b4c35d467a792f.jpg);
+    background-size: cover;
+}
+.card4{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    border-radius: 18px;
+    background-image: url(img/f7acf77284d31f632c161f6fc76ffef0.jpg);
+    background-size: cover;
+}
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    justify-content: space-between;
+}
+.card5{
+    background-color: gold;
+    width: 119px;
+    height: 120px;
+    border-radius: 18px;
+    background-image: url(img/023f8bf18274f5cb0f03377ba73be0da.jpg);
+    background-size: cover;
+}
+.card6{
+    background-color: black;
+    width: 119px;
+    height: 120px;
+    border-radius: 18px;
+    background-image: url(img/1b78386b35f401227a892921e4483759.jpg);
+    background-size: cover;
+}
+.card7{
+    background-color: black;
+    width: 119px;
+    height: 120px;
+    border-radius: 18px;
+    background-image: url(img/4a4685e027815984c45d9048e085811f.jpg);
+    background-size: cover;
+    margin-top: 250px;
+}
+section div a{
+    color: goldenrod;
+    text-decoration: none;
+    font-style: oblique;
+    display: flex;
+    justify-content: center;
+    background-color: black;
+}
+button a{
+    text-decoration: none;
+    color: black;
+    font-size: larger;
+    font-weight: 800;
+}
